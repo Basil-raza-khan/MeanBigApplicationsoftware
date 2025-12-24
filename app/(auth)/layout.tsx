@@ -12,7 +12,7 @@ export default function AuthLayout({
     <div className="min-h-screen bg-gradient-to-br from-brand-brown-dark via-brand-brown to-brand-brown-light flex flex-col">
       <header className="p-4 md:p-6">
         <Link href="/" className="font-montez text-white text-2xl md:text-3xl">
-          Leather Brothers
+          Elegant Leather
         </Link>
       </header>
       <main className="flex-1 flex items-center justify-center p-4">

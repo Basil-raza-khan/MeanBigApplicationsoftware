@@ -6,21 +6,23 @@ import { ChevronDown } from "lucide-react"
 
 export function HeroSection() {
   return (
-    <section className="relative w-full h-[50vh] md:h-[60vh] lg:h-[80vh] overflow-hidden">
-      <motion.div
-        initial={{ scale: 1.1 }}
-        animate={{ scale: 1 }}
-        transition={{ duration: 1.5, ease: "easeOut" }}
-        className="absolute inset-0"
-      >
-        <div 
-          className="w-full h-full bg-cover bg-center"
-          style={{ 
-            backgroundImage: "linear-gradient(to bottom, rgba(67, 40, 24, 0.3), rgba(67, 40, 24, 0.6)), url('/images/header-image.png')",
-            backgroundColor: "#432818"
-          }}
-        />
-      </motion.div>
+    <section className="relative w-full h-[50vh] md:h-[60vh] lg:h-[100vh] overflow-hidden">
+        <motion.div
+          initial={{ scale: 1.1 }}
+          animate={{ scale: 1 }}
+          transition={{ duration: 2, ease: "easeOut" }}
+          className="absolute inset-0"
+        >
+          <video
+            src="/assets/productbg.mp4"
+            autoPlay
+            // loop
+            
+            muted
+            className="absolute inset-0 w-full h-full object-cover object-center"
+          />
+          <div className="absolute inset-0 bg-black/20" />
+        </motion.div>
       
       <div className="absolute inset-0 flex flex-col items-center justify-center text-center px-4">
         <motion.h1
@@ -60,6 +62,10 @@ export function HeroSection() {
         <motion.div
           animate={{ y: [0, 8, 0] }}
           transition={{ repeat: Infinity, duration: 1.5 }}
+          onClick={() => {
+            const nextSection = document.querySelector('section:nth-of-type(2)');
+            nextSection?.scrollIntoView({ behavior: 'smooth' });
+          }}
           className="w-12 h-12 flex items-center justify-center rounded-full bg-white/20 backdrop-blur-sm cursor-pointer hover:bg-white/30 transition-colors"
         >
           <ChevronDown className="w-6 h-6 text-white" />

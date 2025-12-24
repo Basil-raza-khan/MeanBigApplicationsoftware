@@ -9,7 +9,9 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Mail, Lock, ArrowRight } from "lucide-react"
 
 export default function LoginPage() {
+  
   const handleSubmit = (e: React.FormEvent) => {
+    
     e.preventDefault()
   }
 
@@ -62,10 +64,12 @@ export default function LoginPage() {
             whileHover={{ scale: 1.02 }}
             whileTap={{ scale: 0.98 }}
           >
+            <Link href="/dashboard" >
             <Button type="submit" size="xl" className="w-full rounded-xl gap-2">
               Sign In
               <ArrowRight className="w-4 h-4" />
             </Button>
+            </Link>
           </motion.div>
         </form>
 

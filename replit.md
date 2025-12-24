@@ -1,8 +1,8 @@
-# Leather Brothers E-commerce Website
+# Elegant Leather E-commerce Website
 
 ## Overview
 
-This is a full-stack e-commerce website for "Leather Brothers," a leather goods retailer. The application features a React-based frontend with a modern component library and an Express backend. The site showcases leather products including wallets, bags, belts, and backpacks with a warm, elegant design aesthetic using brown and gold color schemes.
+This is a full-stack e-commerce website for "Elegant Leather," a leather goods retailer. The application features a React-based frontend with a modern component library and an Express backend. The site showcases leather products including wallets, bags, belts, and backpacks with a warm, elegant design aesthetic using brown and gold color schemes.
 
 ## User Preferences
 

@@ -4,10 +4,11 @@ import React from "react"
 import { motion } from "framer-motion"
 import { fadeInUp, staggerContainer, slideInLeft, slideInRight } from "@/lib/animations"
 import { Button } from "@/components/ui/button"
+import Image from "next/image"
 
 export function AboutSection() {
   return (
-    <section id="about" className="py-16 md:py-24 lg:py-32 bg-brand-cream overflow-hidden">
+    <section id="about" className="py-16 md:py-24 lg:py-30 bg-brand-cream overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 md:px-8 lg:px-16">
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
           <motion.div
@@ -17,16 +18,18 @@ export function AboutSection() {
             viewport={{ once: true, margin: "-100px" }}
             className="relative order-2 lg:order-1"
           >
-            <div className="relative">
+            <div className="relative max-w-md mx-auto lg:mx-0">
               <div className="absolute -top-4 -left-4 w-full h-full bg-brand-gold/20 rounded-2xl" />
               <div 
                 className="relative w-full aspect-[4/5] rounded-2xl bg-brand-brown-light/20"
-                style={{
-                  backgroundImage: "url('/images/about-us-image.svg')",
-                  backgroundSize: "cover",
-                  backgroundPosition: "center"
-                }}
-              />
+                />
+                <Image 
+                  src="https://m.media-amazon.com/images/I/61pee2pxO-L._AC_UY1000_.jpg"
+                  alt="Leather craftsmanship"
+                  fill
+                  className="object-contain rounded-2xl"
+                />
+              <div className="absolute -bottom-4 -right-4 w-full h-full bg-brand-brown-dark/20 rounded-2xl" />
             </div>
           </motion.div>
 

@@ -12,7 +12,7 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist
 ;
 ;
 const metadata = {
-    title: "Leather Brothers - Premium Leather Goods",
+    title: "Elegant Leather - Premium Leather Goods",
     description: "Handcrafted premium leather products since 1990. Discover timeless elegance in our collection of bags, wallets, and belts."
 };
 function RootLayout({ children }) {

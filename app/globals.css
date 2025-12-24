@@ -63,3 +63,23 @@
 html {
   scroll-behavior: smooth;
 }
+
+
+/* Hide scrollbar globally */
+html, body {
+  -ms-overflow-style: none; /* Hide the scrollbar for IE and Edge */
+  scrollbar-width: none; /* Hide the scrollbar for Firefox */
+}
+
+html::-webkit-scrollbar, body::-webkit-scrollbar {
+  display: none; /* Hide the scrollbar for Chrome, Safari, and Edge */
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none; /* Hide the scrollbar */
+}
+
+.hide-scrollbar {
+  -ms-overflow-style: none; /* Hide the scrollbar for IE and Edge */
+  scrollbar-width: none; /* Hide the scrollbar for Firefox */
+}

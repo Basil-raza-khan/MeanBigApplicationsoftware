@@ -1,8 +1,10 @@
+import { LeatherProduct } from "@/interfaces/ILeathers";
+
 export const navigationItems = [
   { label: "HOME", href: "/", active: true },
   { label: "About Us", href: "#about", active: false },
-  { label: "Products", href: "#products", active: false },
-  { label: "News", href: "#news", active: false },
+  { label: "Products", href: "/product", active: false },
+  { label: "Leathers", href: "/leathers", active: false },
   { label: "Contact Us", href: "#contact", active: false },
 ];
 
@@ -29,16 +31,16 @@ export const footerPolicies = [
 ];
 
 export const categories = [
-  { id: 1, name: "Wallets", image: "/images/category-01.png", count: 45 },
-  { id: 2, name: "Bags", image: "/images/category-02.png", count: 32 },
-  { id: 3, name: "Belts", image: "/images/category-03.png", count: 28 },
+  { id: 1, name: "Wallets", image: "/assets/product-01.png", count: 45 },
+  { id: 2, name: "Bags", image: "/assets/product-02.png", count: 32 },
+  { id: 3, name: "Belts", image: "/assets/product-03.png", count: 28 },
 ];
 
 export const products = [
-  { id: 1, name: "Classic Leather Bag", price: 299, image: "/images/product-01.png", category: "Bags" },
-  { id: 2, name: "Premium Wallet", price: 149, image: "/images/product-02.png", category: "Wallets" },
-  { id: 3, name: "Designer Belt", price: 199, image: "/images/product-03.png", category: "Belts" },
-  { id: 4, name: "Travel Bag", price: 399, image: "/images/product-04.png", category: "Bags" },
+  { id: 1, name: "Classic Leather Bag", price: 299, image: "/assets/product-01.png", category: "Bags" },
+  { id: 2, name: "Premium Wallet", price: 149, image: "/assets/product-02.png", category: "Wallets" },
+  { id: 3, name: "Designer Belt", price: 199, image: "/assets/product-03.png", category: "Belts" },
+  { id: 4, name: "Travel Bag", price: 399, image: "/assets/product-04.png", category: "Bags" },
 ];
 
 export const testimonials = [
@@ -48,15 +50,15 @@ export const testimonials = [
     role: "CEO, Tech Corp",
     text: "The quality of leather products is exceptional. I've been a customer for years and always impressed with the craftsmanship.",
     rating: 5,
-    avatar: "/images/avatar-1.png"
+    avatar: "/assets/avatar-1.png"
   },
   {
     id: 2,
     name: "Sarah Johnson", 
     role: "Designer",
-    text: "Beautiful craftsmanship and attention to detail. Highly recommend Leather Brothers for premium leather goods!",
+    text: "Beautiful craftsmanship and attention to detail. Highly recommend Elegant Leather for premium leather goods!",
     rating: 5,
-    avatar: "/images/avatar-2.png"
+    avatar: "/assets/avatar-2.png"
   },
   {
     id: 3,
@@ -64,6 +66,65 @@ export const testimonials = [
     role: "Entrepreneur",
     text: "Outstanding customer service and premium quality products. Worth every penny spent on these timeless pieces.",
     rating: 5,
-    avatar: "/images/avatar-3.png"
+    avatar: "/assets/avatar-3.png"
   }
 ];
+
+export const leatherProducts: LeatherProduct[] = [
+  {
+    id: 1,
+    name: "Old Harness",
+    tags: ["Grain", "Smooth", "Oiled"],
+    imageUrl: "/assets/mat1.png",
+    videoUrl: "/assets/material1.mp4"
+  },
+  {
+    id: 2,
+    name: "Frosty",
+    tags: ["Grain", "Naturally Tumbled", "Waxy"],
+    imageUrl: "/assets/mat2.jpg",
+    videoUrl: "/assets/material2.mp4"
+  },
+  {
+    id: 3,
+    name: "Silhouette W/P",
+    tags: ["Grain", "Naturally Tumbled", "Semi-Aniline"],
+    imageUrl: "/assets/mat3.jpg",
+    videoUrl: "/assets/material3.mp4"
+  },
+  {
+    id: 4,
+    name: "Vintage Lining",
+    tags: ["Lining", "Smooth", "Oiled"],
+    imageUrl: "/assets/mat2.jpg",
+    videoUrl: "/assets/material2.mp4"
+  },
+    {
+    id: 5,
+    name: "Nubuck Classic",
+    tags: ["Nubuck", "Smooth", "Waxy"],
+     imageUrl: "/assets/mat1.png",
+    videoUrl: "/assets/material1.mp4"
+    },
+    {
+    id: 6,
+    name: "Split Hide",
+    tags: ["Split", "Naturally Tumbled", "Semi-Aniline"],
+    imageUrl: "/assets/mat3.jpg",
+    videoUrl: "/assets/material3.mp4"
+    },
+    {
+    id: 7,
+    name: "Premium Grain",
+    tags: ["Grain", "Smooth", "Oiled"],
+    imageUrl: "/assets/mat4.jpg",
+    videoUrl: "/assets/material2.mp4"
+    },
+    {
+    id: 8, name: "Tumbled Nubuck",
+    tags: ["Nubuck", "Naturally Tumbled", "Waxy"],
+    imageUrl: "/assets/mat5.jpg",
+    videoUrl: "/assets/material1.mp4"
+    }
+  // Add more products as needed
+]

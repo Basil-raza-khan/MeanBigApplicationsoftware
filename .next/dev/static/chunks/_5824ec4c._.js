@@ -32,7 +32,7 @@ function HeroSection() {
                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                     className: "w-full h-full bg-cover bg-center",
                     style: {
-                        backgroundImage: "linear-gradient(to bottom, rgba(67, 40, 24, 0.3), rgba(67, 40, 24, 0.6)), url('/images/header-image.png')",
+                        backgroundImage: "linear-gradient(to bottom, rgba(67, 40, 24, 0.3), rgba(67, 40, 24, 0.6)), url('/assets/headerbg.svg')",
                         backgroundColor: "#432818"
                     }
                 }, void 0, false, {

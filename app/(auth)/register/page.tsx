@@ -20,7 +20,7 @@ export default function RegisterPage() {
           Create Account
         </CardTitle>
         <CardDescription className="font-montserrat text-gray-600">
-          Join Leather Brothers today
+          Join Elegant Leather today
         </CardDescription>
       </CardHeader>
       <CardContent className="pt-4">

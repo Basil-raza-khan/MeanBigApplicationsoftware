@@ -44,7 +44,7 @@ export default function AdminLayout({
         <div className="flex flex-col h-full">
           <div className="p-6 flex items-center justify-between">
             <Link href="/" className="font-montez text-white text-2xl">
-              Leather Brothers
+              Elegant Leather
             </Link>
             <button 
               className="lg:hidden text-white"

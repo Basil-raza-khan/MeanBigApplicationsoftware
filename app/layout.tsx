@@ -2,7 +2,7 @@ import type { Metadata } from "next"
 import "./globals.css"
 
 export const metadata: Metadata = {
-  title: "Leather Brothers - Premium Leather Goods",
+  title: "Elegant Leather - Premium Leather Goods",
   description: "Handcrafted premium leather products since 1990. Discover timeless elegance in our collection of bags, wallets, and belts.",
 }
 
